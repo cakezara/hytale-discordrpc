@@ -1,0 +1,19 @@
+{
+  "Group": "dev.hytalemodding",
+  "Name": "Hytale-DiscordRPC",
+  "Version": "1.0.0",
+  "Description": "A mod to display the game in your Discord status",
+  "Authors": [
+    {
+      "Name": "heart2zara",
+      "Email": "zara@eevee.ink",
+      "Url": "https://eevee.ink"
+    }
+  ],
+  "Website": "site",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "zara.DiscordRPC"
+}
